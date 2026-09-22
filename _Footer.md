@@ -1,0 +1,1 @@
+Historical reference material only — not for navigation or operational use. Source research © Paul Freeman, used with permission. [Visit and support the original archive](https://www.airfields-freeman.com/).
